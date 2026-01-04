@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cities Skylines 2 Game Shop</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+    }
+    h1 {
+      margin-top: 0;
+    }
+    .price {
+      color: green;
+      font-size: 22px;
+      font-weight: bold;
+    }
+    .buy {
+      background: #d32f2f;
+      color: #fff;
+      padding: 15px;
+      margin-top: 20px;
+      border-radius: 6px;
+    }
+    .buy a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Cities: Skylines II</h1>
+  <p>Version: Windows</p>
+  <p class="price">Price: ৳550</p>
+
+  <div class="buy">
+    <p>Buy with bKash</p>
+    <p>bKash Number: 01XXXXXXXXX</p>
+    <p>Amount: ৳550</p>
+    <a href="https://www.bkash.com" target="_blank">
+      Tap here to open bKash
+    </a>
+  </div>
+</div>
+
+</body>
+</html>
